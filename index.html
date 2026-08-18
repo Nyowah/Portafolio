@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <!-- SEO & Social Sharing (OpenGraph) for WhatsApp & Telegram previews -->
+  <title>Portafolio de Proyectos | Branding · Contenido · Soluciones Digitales</title>
+  <meta name="description" content="Estrategia, diseño y tecnología. Descubre casos de éxito en marketing, desarrollo de aplicaciones móviles, producción audiovisual y branding para empresas del sector automotriz y jurídico.">
+  <meta name="author" content="Agencia Digital / Portafolio de Proyectos">
+  <meta name="theme-color" content="#090d16">
+  
+  <!-- Open Graph / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Portafolio de Proyectos | Branding · Contenido · Soluciones Digitales">
+  <meta property="og:description" content="Estrategia, diseño y tecnología para potenciar el valor de tu negocio. Casos reales: Probaktronic, Injectronic Motor Lima, Iuris Prudentia.">
+  <meta property="og:image" content="assets/05_Agencia_Digital_Panoramica.jpg">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Outfit & Syne -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for UI Controls -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+  <!-- Background Glow & Grid Canvas -->
+  <div class="ambient-glow glow-top" aria-hidden="true"></div>
+  <div class="ambient-glow glow-bottom" aria-hidden="true"></div>
+  
+  <!-- Top Navigation Header -->
+  <header class="main-header" id="navbar">
+    <div class="container header-container">
+      <a href="#hero" class="brand-logo" aria-label="Ir al inicio">
+        <span class="logo-icon"><i class="fa-solid fa-layer-group"></i></span>
+        <span class="logo-text">PORTAFOLIO<strong>.DIGITAL</strong></span>
+      </a>
+      
+      <nav class="desktop-nav" id="desktopNav">
+        <a href="#servicios" class="nav-link"><i class="fa-solid fa-compass"></i> Servicios</a>
+        <a href="#proyectos" class="nav-link"><i class="fa-solid fa-folder-open"></i> Proyectos</a>
+        <a href="#metodologia" class="nav-link"><i class="fa-solid fa-route"></i> Proceso</a>
+        <a href="#contacto" class="nav-link nav-cta"><i class="fa-brands fa-whatsapp"></i> Hablemos</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button id="btnShareHeader" class="btn-icon-share" title="Compartir Portafolio" aria-label="Compartir este portafolio">
+          <i class="fa-solid fa-share-nodes"></i>
+        </button>
+        <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-header">
+      <span class="drawer-title">Menú de Navegación</span>
+      <button class="drawer-close" id="drawerClose" aria-label="Cerrar menú">&times;</button>
+    </div>
+    <div class="drawer-links">
+      <a href="#hero" class="drawer-link"><i class="fa-solid fa-house"></i> Inicio</a>
+      <a href="#servicios" class="drawer-link"><i class="fa-solid fa-compass"></i> Estrategia y Servicios</a>
+      <a href="#caso-probaktronic" class="drawer-link"><i class="fa-solid fa-mobile-screen-button"></i> Probaktronic (App & Redes)</a>
+      <a href="#caso-injectronic" class="drawer-link"><i class="fa-solid fa-video"></i> Injectronic (Web & TikTok)</a>
+      <a href="#caso-iuris" class="drawer-link"><i class="fa-solid fa-scale-balanced"></i> Iuris Prudentia (Branding)</a>
+      <a href="#metodologia" class="drawer-link"><i class="fa-solid fa-route"></i> Proceso de Trabajo</a>
+      <a href="#contacto" class="drawer-link drawer-cta"><i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ========================================================
+         SECCIÓN 1: HERO / PORTADA (Página 1 del PDF)
+         ======================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-pill">
+            <span class="pill-dot"></span>
+            <span class="pill-text">BRANDING · CONTENIDO · SOLUCIONES DIGITALES</span>
+          </div>
+          
+          <h1 class="hero-title">
+            Portafolio de <span class="text-gradient">Proyectos</span>
+          </h1>
+          
+          <p class="hero-description">
+            Estrategia integral para marcas de alto rendimiento: creación de contenido de video de alto impacto, desarrollo de aplicaciones móviles a medida, páginas web interactivas y campañas de marketing comercial.
+          </p>
+          
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn btn-primary">
+              <span>Explorar Casos de Éxito</span>
+              <i class="fa-solid fa-arrow-down"></i>
+            </a>
+            <a href="https://wa.me/51924152202?text=Hola,%20vi%20tu%20portafolio%20web%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto" target="_blank" rel="noopener" class="btn btn-whatsapp">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>WhatsApp Directo</span>
+            </a>
+          </div>
+
+          <!-- Quick Metrics Bar -->
+          <div class="quick-stats-bar">
+            <div class="stat-item">
+              <span class="stat-number">+10K</span>
+              <span class="stat-label">Audiencia Impactada</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Optimización Móvil</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">360°</span>
+              <span class="stat-label">Soluciones Digitales</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media-wrapper">
+          <div class="hero-image-card">
+            <img src="assets/05_Agencia_Digital_Panoramica.jpg" alt="Agencia Creativa Digital y Espacio de Trabajo Audiovisual" class="hero-img" loading="eager">
+            <div class="hero-media-overlay">
+              <div class="floating-badge badge-1">
+                <i class="fa-solid fa-code"></i>
+                <span>Web & Apps</span>
+              </div>
+              <div class="floating-badge badge-2">
+                <i class="fa-solid fa-clapperboard"></i>
+                <span>Producción 4K</span>
+              </div>
+              <div class="floating-badge badge-3">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Marketing & Redes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SECCIÓN 2: ESTRATEGIA, DISEÑO Y TECNOLOGÍA (Página 2 del PDF)
+         ======================================================== -->
+    <section class="services-section" id="servicios">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">PROPUESTA DE VALOR</span>
+          <h2 class="section-title">Estrategia, diseño <br class="mobile-hide">y tecnología</h2>
+          <p class="section-desc">Una solución coherente para cada punto de contacto con tus clientes.</p>
+        </div>
+
+        <div class="services-dual-grid">
+          <!-- Columna 1: Marca y Contenido -->
+          <div class="service-card card-brand">
+            <div class="card-glow-indicator indicator-brand"></div>
+            <div class="card-header">
+              <div class="service-icon-box icon-brand">
+                <i class="fa-solid fa-bullhorn"></i>
+              </div>
+              <div>
+                <h3 class="service-card-title">Marca y Contenido</h3>
+                <p class="service-card-sub">Visibilidad y conexión emocional</p>
+              </div>
+            </div>
+
+            <ul class="service-feature-list">
+              <li>
+                <span class="check-bullet"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Diagnóstico y estrategia de redes</strong>
+                  <p>Análisis de audiencia y canales óptimos para captar clientes.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check-bullet"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Creación y configuración de perfiles</strong>
+                  <p>Optimización profesional de cuentas en TikTok, Facebook e Instagram.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check-bullet"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Branding e identidad visual</strong>
+                  <p>Diseño de logotipos corporativos, paletas de color y sistemas de marca.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check-bullet"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Flyers y campañas promocionales</strong>
+                  <p>Piezas gráficas de alto impacto pensadas para llamadas directas a la acción.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check-bullet"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Grabación y edición de videos en el local</strong>
+                  <p>Producción audiovisual in situ con formato vertical para Reels y TikTok.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="card-footer-visual">
+              <img src="assets/01_Marketing_Growth_Megafono_Cohete_3D.jpg" alt="Marketing y Crecimiento 3D" class="service-mini-thumb">
+              <span class="visual-tag">Enfoque en Conversión</span>
+            </div>
+          </div>
+
+          <!-- Columna 2: Productos Digitales -->
+          <div class="service-card card-digital">
+            <div class="card-glow-indicator indicator-digital"></div>
+            <div class="card-header">
+              <div class="service-icon-box icon-digital">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+              <div>
+                <h3 class="service-card-title">Productos Digitales</h3>
+                <p class="service-card-sub">Herramientas y plataformas interactivas</p>
+              </div>
+            </div>
+
+            <ul class="service-feature-list">
+              <li>
+                <span class="check-bullet bullet-digital"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Diseño y realización de páginas web</strong>
+                  <p>Portales comerciales rápidos, responsivos y preparados para vender.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check-bullet bullet-digital"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Desarrollo de aplicaciones móviles</strong>
+                  <p>Apps intuitivas para Android e iOS con experiencia de usuario optimizada.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check-bullet bullet-digital"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Catálogos digitales de productos</strong>
+                  <p>Navegación ágil por categorías de repuestos, servicios y cursos.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check-bullet bullet-digital"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Manuales y contenidos de soporte</strong>
+                  <p>Archivos técnicos y documentación clara para clientes y técnicos.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check-bullet bullet-digital"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Implementación y mejora continua</strong>
+                  <p>Evolución de software y mantenimiento constante de la plataforma.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="card-footer-visual">
+              <img src="assets/04_Desarrollo_Web_y_Apps_Agencia_3D.jpg" alt="Desarrollo Web y Apps Móviles" class="service-mini-thumb">
+              <span class="visual-tag tag-digital">Experiencia UI/UX</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Filter Bar & Master Container -->
+    <section class="projects-master-section" id="proyectos">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">CASOS DE ESTUDIO REALES</span>
+          <h2 class="section-title">Trabajos Destacados</h2>
+          <p class="section-desc">Soluciones reales implementadas para empresas líderes en sus sectores.</p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="filter-tabs" role="tablist">
+          <button class="filter-btn active" data-filter="all">Todos los Casos</button>
+          <button class="filter-btn" data-filter="probaktronic">Probaktronic (App & Redes)</button>
+          <button class="filter-btn" data-filter="injectronic">Injectronic (Web & TikTok)</button>
+          <button class="filter-btn" data-filter="iuris">Iuris Prudentia (Branding)</button>
+        </div>
+
+        <!-- ========================================================
+             CASO 1: PROBAKTRONIC (Página 3 del PDF)
+             ======================================================== -->
+        <div class="case-study-block" id="caso-probaktronic" data-category="probaktronic">
+          <div class="case-meta-header">
+            <div class="brand-badge-container">
+              <img src="assets/logo_probaktronic.jpeg" alt="Logo Oficial Probaktronic" class="client-logo original-logo">
+              <div class="brand-info">
+                <h3 class="client-name">Probaktronic</h3>
+                <p class="client-tags">
+                  <span class="tag-pill"><i class="fa-solid fa-users"></i> 8,8 mil seguidores</span>
+                  <span class="tag-pill"><i class="fa-solid fa-microchip"></i> Investigación y desarrollo de equipos electrónicos</span>
+                  <span class="tag-pill"><i class="fa-solid fa-car"></i> Servicio automotor</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-grid">
+            <div class="case-text-col">
+              <h4 class="case-headline">
+                Redes sociales, contenido audiovisual, piezas gráficas y una app pensada para el usuario técnico.
+              </h4>
+              <p class="case-body">
+                El proyecto conectó la presencia de marca con herramientas de uso real: asesoría y creación de redes sociales, flyers comerciales y videos realizados dentro del local. La aplicación reúne productos automotrices por categorías, venta directa, manuales de ECU, archivos técnicos, actualizaciones y canales de soporte en una experiencia clara y accesible.
+              </p>
+
+              <!-- Highlights list -->
+              <div class="highlights-grid">
+                <div class="highlight-item">
+                  <i class="fa-solid fa-mobile-screen highlight-icon"></i>
+                  <div>
+                    <strong>Rediseño App Móvil</strong>
+                    <span>Categorización intuitiva de bobinas, sensores, ECUs y soporte.</span>
+                  </div>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-bullhorn highlight-icon"></i>
+                  <div>
+                    <strong>Flyers de Alta Conversión</strong>
+                    <span>Campañas para cursos de programación con convocatorias "¡Cupo Lleno!".</span>
+                  </div>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-video highlight-icon"></i>
+                  <div>
+                    <strong>Videos en Taller</strong>
+                    <span>Grabación in situ demostrando equipos técnicos y banco de pruebas.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="case-cta-row">
+                <button class="btn btn-secondary open-lightbox" data-img="assets/flyer_probaktronic.jpg" data-title="Flyer Curso Presencial Programación de ECUs - Probaktronic">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> Ver Flyer en Detalle
+                </button>
+                <a href="https://wa.me/51910697674?text=Hola,%20vengo%20del%20portafolio%20digital%20y%20deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20Probaktronic" target="_blank" rel="noopener" class="btn btn-outline-whatsapp">
+                  <i class="fa-brands fa-whatsapp"></i> +51 910 697 674
+                </a>
+              </div>
+            </div>
+
+            <!-- Columna Visual: Slider Interactivo Antes / Después + Flyer -->
+            <div class="case-visual-col">
+              <!-- Interactive Before / After Mobile Comparison Slider -->
+              <div class="before-after-wrapper">
+                <div class="ba-header">
+                  <span class="ba-label"><i class="fa-solid fa-sliders"></i> Comparador Interactivo UI/UX</span>
+                  <span class="ba-instruction">Desliza para comparar</span>
+                </div>
+                <div class="ba-container" id="probakBaContainer">
+                  <div class="ba-img-layer ba-after">
+                    <img src="assets/app_probak_despues.png" alt="App Probaktronic Versión Optimizada Rediseñada (Después)">
+                    <span class="layer-tag tag-after">✨ NUEVA VERSIÓN</span>
+                  </div>
+                  <div class="ba-img-layer ba-before" id="probakBeforeLayer">
+                    <img src="assets/app_probak_antes.png" alt="App Probaktronic Versión Anterior (Antes)">
+                    <span class="layer-tag tag-before">VERSIÓN ANTERIOR</span>
+                  </div>
+                  <div class="ba-handle" id="probakHandle">
+                    <div class="handle-line"></div>
+                    <div class="handle-circle">
+                      <i class="fa-solid fa-left-right"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Flyer Preview Card -->
+              <div class="flyer-card-preview">
+                <img src="assets/flyer_probaktronic.jpg" alt="Flyer Curso de Programación de ECUs Probaktronic" class="flyer-thumb open-lightbox" data-img="assets/flyer_probaktronic.jpg" data-title="Flyer Curso Presencial Programación de ECUs - Probaktronic">
+                <div class="flyer-info-overlay">
+                  <span class="flyer-badge"><i class="fa-solid fa-certificate"></i> Campaña Curso Presencial</span>
+                  <span class="flyer-hint"><i class="fa-solid fa-expand"></i> Toca para ampliar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========================================================
+             CASO 2: INJECTRONIC MOTOR LIMA (Página 4 del PDF)
+             ======================================================== -->
+        <div class="case-study-block" id="caso-injectronic" data-category="injectronic">
+          <div class="case-meta-header">
+            <div class="brand-badge-container">
+              <img src="assets/logo_injectronic.jpeg" alt="Logo Oficial Injectronic Motor Lima" class="client-logo original-logo">
+              <div class="brand-info">
+                <h3 class="client-name">Injectronic Motor Lima</h3>
+                <p class="client-tags">
+                  <span class="tag-pill"><i class="fa-brands fa-tiktok"></i> @injectronicmotorlima1</span>
+                  <span class="tag-pill"><i class="fa-solid fa-heart"></i> 1830 Me gusta · 1244 Seguidores</span>
+                  <span class="tag-pill"><i class="fa-solid fa-location-dot"></i> Av. Chancas Los S10, Santa Anita, Lima</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-grid">
+            <div class="case-text-col">
+              <h4 class="case-headline">
+                Una presencia digital preparada para explicar servicios técnicos, comunicar cursos y generar contacto.
+              </h4>
+              <p class="case-body">
+                Se realizó la página web como centro de información comercial y se diseñaron flyers para servicios y capacitaciones técnicas. La comunicación organiza una oferta especializada —diagnóstico, electrónica automotriz, reparación de ECUs y cursos— con una identidad reconocible en azul, verde y blanco y llamados a la acción fáciles de compartir.
+              </p>
+
+              <!-- Services Technical Badges List -->
+              <div class="tech-services-box">
+                <h5 class="services-list-title"><i class="fa-solid fa-wrench"></i> Oferta y Servicios Comunicados:</h5>
+                <div class="services-tags-cloud">
+                  <span class="svc-tag"><i class="fa-solid fa-car-battery"></i> Escaneo y Diagnóstico Computarizado</span>
+                  <span class="svc-tag"><i class="fa-solid fa-gas-pump"></i> Conversión GNV / GLP (5ta Gen)</span>
+                  <span class="svc-tag"><i class="fa-solid fa-microchip"></i> Reparación y Banqueo de ECUs</span>
+                  <span class="svc-tag"><i class="fa-solid fa-key"></i> Programación de Llaves y Duplicados</span>
+                  <span class="svc-tag"><i class="fa-solid fa-gauge-high"></i> Corrección de Odómetro & Tableros</span>
+                  <span class="svc-tag"><i class="fa-solid fa-graduation-cap"></i> Cursos KTAG, UPA y Banqueo</span>
+                </div>
+              </div>
+
+              <div class="case-cta-row">
+                <button class="btn btn-secondary open-lightbox" data-img="assets/flyer_injectronic.jpg" data-title="Flyer Oficial de Servicios y Cursos - Injectronic Motor Lima">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> Ver Flyer de Servicios
+                </button>
+                <a href="https://wa.me/51924152202?text=Hola,%20vi%20el%20portafolio%20y%20deseo%20consultar%20por%20los%20servicios%20de%20Injectronic%20Motor%20Lima" target="_blank" rel="noopener" class="btn btn-outline-whatsapp">
+                  <i class="fa-brands fa-whatsapp"></i> 924 152 202
+                </a>
+              </div>
+            </div>
+
+            <!-- Columna Visual: TikTok Reel Interactivo / Video Player + Flyer -->
+            <div class="case-visual-col">
+              <!-- Interactive Mobile TikTok / Reels Video Player -->
+              <div class="video-showcase-container">
+                <div class="video-card-header">
+                  <span class="video-tag"><i class="fa-brands fa-tiktok"></i> Feed Interactivo de Videos</span>
+                  <span class="video-helper-tag"><i class="fa-solid fa-play"></i> Toca el video para reproducir</span>
+                </div>
+
+                <div class="smartphone-video-mockup">
+                  <div class="phone-speaker"></div>
+                  <div class="phone-screen-content">
+                    <!-- Interactive Video Canvas / Player -->
+                    <div class="interactive-video-player" id="injectronicVideoPlayer" data-playing="false">
+                      <!-- Simulated Dynamic Video Layer with Real Playback -->
+                      <div class="simulated-video-feed" id="videoCanvasFeed">
+                        <!-- Animated Video Simulation Stream -->
+                        <div class="video-animation-layer" id="videoAnimLayer">
+                          <div class="video-scene-item scene-gnv active-scene">
+                            <div class="scene-overlay-gradient"></div>
+                            <div class="scene-center-content">
+                              <span class="scene-pill"><i class="fa-solid fa-gas-pump"></i> SISTEMA GNV / GLP</span>
+                              <h4>Calibración & Afinamiento 5ta Gen</h4>
+                              <p>Diagnóstico en tiempo real y pruebas de inyectores en taller</p>
+                              <div class="audio-wave-anim">
+                                <span></span><span></span><span></span><span></span><span></span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="video-interactive-hud">
+                          <!-- Play/Pause Big Central Indicator -->
+                          <div class="play-indicator-overlay" id="injectronicPlayIndicator">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                          
+                          <!-- Heart Animation Container for Double Tap -->
+                          <div class="floating-hearts-container" id="heartsContainer"></div>
+
+                          <!-- TikTok Sidebar Action Buttons -->
+                          <div class="tiktok-actions-sidebar">
+                            <div class="tiktok-action-btn like-btn" id="btnLikeInjectronic">
+                              <i class="fa-solid fa-heart"></i>
+                              <span class="counter" id="likeCounterInjectronic">1.8k</span>
+                            </div>
+                            <div class="tiktok-action-btn" id="btnCommentsInjectronic">
+                              <i class="fa-solid fa-comment-dots"></i>
+                              <span class="counter">84</span>
+                            </div>
+                            <div class="tiktok-action-btn btn-share-video" data-share-title="Injectronic Motor Lima en TikTok">
+                              <i class="fa-solid fa-share"></i>
+                              <span class="counter">312</span>
+                            </div>
+                            <div class="tiktok-action-btn sound-toggle-btn" id="btnSoundInjectronic" title="Activar/Silenciar Audio">
+                              <i class="fa-solid fa-volume-high"></i>
+                            </div>
+                          </div>
+
+                          <!-- Bottom Video Creator Caption -->
+                          <div class="tiktok-caption-bottom">
+                            <div class="creator-badge">
+                              <img src="assets/logo_injectronic.jpeg" alt="Avatar" class="avatar-mini">
+                              <strong>@injectronicmotorlima1</strong>
+                              <span class="follow-btn">Seguir</span>
+                            </div>
+                            <p class="caption-text">Mantenimiento y diagnóstico de sistemas GNV-GLP e inyección electrónica automotriz en Santa Anita 🚗⚡</p>
+                            <div class="music-ticker">
+                              <i class="fa-solid fa-music"></i>
+                              <span class="ticker-text">Audio original - Injectronic Motor Lima</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Flyer de Servicios Injectronic con Zoom -->
+                <div class="flyer-card-preview mt-3">
+                  <img src="assets/flyer_injectronic.jpg" alt="Flyer Servicios Injectronic Motor Lima" class="flyer-thumb open-lightbox" data-img="assets/flyer_injectronic.jpg" data-title="Flyer Oficial de Servicios y Cursos - Injectronic Motor Lima">
+                  <div class="flyer-info-overlay">
+                    <span class="flyer-badge"><i class="fa-solid fa-receipt"></i> Lista de Servicios & Cursos</span>
+                    <span class="flyer-hint"><i class="fa-solid fa-expand"></i> Toca para ampliar</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========================================================
+             CASO 3: IURIS PRUDENTIA SAC (Página 5 del PDF)
+             ======================================================== -->
+        <div class="case-study-block" id="caso-iuris" data-category="iuris">
+          <div class="case-meta-header">
+            <div class="brand-badge-container">
+              <img src="assets/logo_iuris.jpeg" alt="Logo Oficial Iuris Prudentia SAC" class="client-logo original-logo">
+              <div class="brand-info">
+                <h3 class="client-name">IURIS PRUDENTIA SAC</h3>
+                <p class="client-tags">
+                  <span class="tag-pill"><i class="fa-solid fa-scale-balanced"></i> Asesores Jurídicos & Abogados</span>
+                  <span class="tag-pill"><i class="fa-brands fa-tiktok"></i> Contenido Legal Educativo</span>
+                  <span class="tag-pill"><i class="fa-solid fa-eye"></i> +3000 Visualizaciones en Video</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-grid">
+            <div class="case-text-col">
+              <h4 class="case-headline">
+                Proyecto en desarrollo para una comunicación jurídica sobria, clara y preparada para crecer.
+              </h4>
+              <p class="case-body">
+                Diseño de identidad corporativa y estrategia de contenido audiovisual en redes sociales para firma legal. Se orientó la comunicación hacia la transmisión de confianza, profesionalismo y asesoría jurídica accesible mediante cápsulas de video con alto volumen de reproducciones orgánicas.
+              </p>
+
+              <div class="highlights-grid">
+                <div class="highlight-item">
+                  <i class="fa-solid fa-award highlight-icon gold-icon"></i>
+                  <div>
+                    <strong>Branding Institucional</strong>
+                    <span>Sello de prestigio, balanza de la justicia y tipografía corporativa refinada.</span>
+                  </div>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-video highlight-icon gold-icon"></i>
+                  <div>
+                    <strong>Videos de Asesoría Legal</strong>
+                    <span>Formatos de video claros para TikTok con más de 3,020 reproducciones.</span>
+                  </div>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-shield-halved highlight-icon gold-icon"></i>
+                  <div>
+                    <strong>Estrategia de Crecimiento</strong>
+                    <span>Estructura preparada para escalar en servicios corporativos y civiles.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="case-cta-row">
+                <button class="btn btn-secondary open-lightbox" data-img="assets/03_Sello_Dorado_Iuris_Prudentia.jpg" data-title="Sello Corporativo 3D - Iuris Prudentia SAC Abogados">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> Ver Sello Institucional 3D
+                </button>
+              </div>
+            </div>
+
+            <!-- Columna Visual: Sello 3D & Video Mockup Legal -->
+            <div class="case-visual-col">
+              <div class="iuris-dual-visual">
+                <!-- Sello Dorado 3D -->
+                <div class="legal-brand-card">
+                  <img src="assets/03_Sello_Dorado_Iuris_Prudentia.jpg" alt="Sello Dorado 3D de Iuris Prudentia" class="legal-seal-img open-lightbox" data-img="assets/03_Sello_Dorado_Iuris_Prudentia.jpg" data-title="Sello Corporativo 3D - Iuris Prudentia SAC">
+                  <div class="seal-caption">
+                    <span><i class="fa-solid fa-shield"></i> Identidad Visual Institucional</span>
+                  </div>
+                </div>
+
+                <!-- Video TikTok Legal Mockup -->
+                <div class="legal-video-card">
+                  <div class="legal-video-preview">
+                    <div class="legal-video-overlay">
+                      <span class="legal-badge"><i class="fa-solid fa-scale-balanced"></i> Asesoría Legal en Video</span>
+                      <div class="legal-metrics-row">
+                        <span><i class="fa-solid fa-play"></i> 3,020 vistas</span>
+                        <span><i class="fa-solid fa-heart"></i> 604 likes</span>
+                      </div>
+                    </div>
+                    <!-- Legal thumbnail from page 5 -->
+                    <img src="assets/03_Produccion_Audiovisual_Reels_TikTok_3D.jpg" alt="Producción de Videos Jurídicos" class="legal-video-thumb">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SECCIÓN 6: METODOLOGÍA / PROCESO DE TRABAJO (Página 6 del PDF)
+         ======================================================== -->
+    <section class="process-section" id="metodologia">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">METODOLOGÍA DE TRABAJO</span>
+          <h2 class="section-title">Un proceso claro, de la idea <br class="mobile-hide">a la implementación</h2>
+          <p class="section-desc">Método flexible para transformar necesidades reales en entregables coherentes y utilizables.</p>
+        </div>
+
+        <div class="process-steps-grid">
+          <!-- Paso 01 -->
+          <div class="step-card">
+            <div class="step-badge">
+              <span class="step-num">01</span>
+              <span class="step-name">Diagnóstico</span>
+            </div>
+            <div class="step-icon-wrapper">
+              <i class="fa-solid fa-magnifying-glass-chart"></i>
+            </div>
+            <h3 class="step-title">Diagnóstico & Estrategia</h3>
+            <p class="step-description">
+              Conversación con el negocio, revisión del público y análisis de necesidades. Se define el problema prioritario, los canales y el alcance antes de diseñar.
+            </p>
+            <ul class="step-bullets">
+              <li><i class="fa-solid fa-angle-right"></i> Entrevista y análisis de objetivos</li>
+              <li><i class="fa-solid fa-angle-right"></i> Mapeo de cliente objetivo</li>
+              <li><i class="fa-solid fa-angle-right"></i> Selección de canales clave</li>
+            </ul>
+          </div>
+
+          <!-- Paso 02 -->
+          <div class="step-card featured-step">
+            <div class="step-badge">
+              <span class="step-num">02</span>
+              <span class="step-name">Dirección creativa</span>
+            </div>
+            <div class="step-icon-wrapper">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3 class="step-title">Dirección Creativa</h3>
+            <p class="step-description">
+              Se ordena el mensaje, la jerarquía visual y el estilo de comunicación. Cada pieza responde a una misma lógica de marca.
+            </p>
+            <ul class="step-bullets">
+              <li><i class="fa-solid fa-angle-right"></i> Guiones y estructura del mensaje</li>
+              <li><i class="fa-solid fa-angle-right"></i> Diseño gráfico y maquetación UI/UX</li>
+              <li><i class="fa-solid fa-angle-right"></i> Coherencia de marca en cada soporte</li>
+            </ul>
+          </div>
+
+          <!-- Paso 03 -->
+          <div class="step-card">
+            <div class="step-badge">
+              <span class="step-num">03</span>
+              <span class="step-name">Producción y mejora</span>
+            </div>
+            <div class="step-icon-wrapper">
+              <i class="fa-solid fa-rocket"></i>
+            </div>
+            <h3 class="step-title">Producción y Mejora</h3>
+            <p class="step-description">
+              Diseño, grabación, desarrollo e implementación en los canales elegidos. La entrega se revisa y mejora según el uso real.
+            </p>
+            <ul class="step-bullets">
+              <li><i class="fa-solid fa-angle-right"></i> Grabación in situ y edición 4K</li>
+              <li><i class="fa-solid fa-angle-right"></i> Programación web y móvil</li>
+              <li><i class="fa-solid fa-angle-right"></i> Optimización continua basada en datos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SECCIÓN 7: CIERRE Y CONTACTO (Página 7 del PDF)
+         ======================================================== -->
+    <section class="cta-contact-section" id="contacto">
+      <div class="container">
+        <div class="cta-banner-box">
+          <span class="cta-label-top">Hablemos</span>
+          <h2 class="cta-big-quote">
+            “Construyamos una presencia que haga visible el valor de tu negocio”
+          </h2>
+          <p class="cta-sub">
+            ¿Tienes un proyecto en mente para tu empresa o negocio? Conversemos directamente y diseñemos la solución que necesitas.
+          </p>
+
+          <div class="cta-buttons-cluster">
+            <a href="https://wa.me/51924152202?text=Hola!%20Revis%C3%A9%20tu%20portafolio%20web%20y%20me%20gustar%C3%ADa%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn btn-whatsapp-giant" id="btnMainWhatsapp">
+              <i class="fa-brands fa-whatsapp"></i>
+              <div>
+                <strong>Chatear por WhatsApp</strong>
+                <small>Respuesta rápida</small>
+              </div>
+            </a>
+
+            <button class="btn btn-share-giant" id="btnShareMain">
+              <i class="fa-solid fa-share-nodes"></i>
+              <div>
+                <strong>Compartir Portafolio</strong>
+                <small>Enviar a un contacto</small>
+              </div>
+            </button>
+          </div>
+
+          <div class="direct-contact-chips">
+            <a href="tel:+51924152202" class="contact-chip">
+              <i class="fa-solid fa-phone"></i> +51 924 152 202
+            </a>
+            <a href="tel:+51910697674" class="contact-chip">
+              <i class="fa-solid fa-phone"></i> +51 910 697 674
+            </a>
+            <span class="contact-chip chip-location">
+              <i class="fa-solid fa-location-dot"></i> Lima, Perú
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="logo-text">PORTAFOLIO<strong>.DIGITAL</strong></span>
+        <p>Branding · Contenido Audiovisual · Soluciones Web y Móviles</p>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 Portafolio de Proyectos. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================
+       STICKY BOTTOM QUICK ACTION BAR (MÓVILES)
+       ======================================================== -->
+  <div class="sticky-mobile-bar" id="stickyMobileBar">
+    <a href="#proyectos" class="sticky-btn">
+      <i class="fa-solid fa-layer-group"></i>
+      <span>Proyectos</span>
+    </a>
+    <a href="https://wa.me/51924152202?text=Hola,%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto" target="_blank" rel="noopener" class="sticky-btn sticky-whatsapp">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span>WhatsApp</span>
+    </a>
+    <button class="sticky-btn" id="btnShareMobile">
+      <i class="fa-solid fa-share-nodes"></i>
+      <span>Compartir</span>
+    </button>
+  </div>
+
+  <!-- ========================================================
+       MODAL LIGHTBOX PARA ZOOM DE IMÁGENES Y FLYERS
+       ======================================================== -->
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar visor">&times;</button>
+      <div class="lightbox-content">
+        <img src="" alt="Vista previa ampliada" id="lightboxImg" class="lightbox-img">
+        <div class="lightbox-caption" id="lightboxCaption">Título de la imagen</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification for Share / Copy -->
+  <div class="toast-notification" id="toastNotification">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastMsg">¡Enlace copiado al portapapeles!</span>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
